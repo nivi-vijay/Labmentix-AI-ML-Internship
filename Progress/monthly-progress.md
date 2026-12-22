@@ -3,8 +3,15 @@
 This page tracks my progress and achievements throughout the six-month Labmentix AI/ML internship.
 
 ## Month 1
-- Project work: Paisabazaar Credit Score Analysis and Prediction
-- Concepts practised: Data preprocessing, EDA, classification and model evaluation.
-- Status: In progress
 
-*I will update this tracker as I complete projects and learn new concepts.*
+### Completed Project
+**Paisabazaar Credit Score Analysis and Prediction**
+
+- Performed data cleaning and preprocessing.
+- Conducted exploratory data analysis and visualisation.
+- Trained and compared five classification models.
+- Selected Random Forest with 82.08% accuracy.
+- Developed an interactive prediction application using Streamlit.
+- Prepared project documentation and source files.
+
+**Status:** Project 1 Completed

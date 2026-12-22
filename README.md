@@ -16,6 +16,7 @@ This repository serves as a central place to track my internship projects, pract
 | S. No. | Project | Domain | Status |
 |---|---|---|---|
 | 1 | [Paisabazaar Credit Score Analysis and Prediction](https://github.com/nivi-vijay/paisabazaar-credit-score-prediction) | Machine Learning – Classification | Completed |
+
 *Individual project repositories will be linked here as they are completed.*
 
 ## Technologies and Tools
